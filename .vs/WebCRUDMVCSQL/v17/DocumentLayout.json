@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80925525-FCD1-46A0-A5A0-9BB75F280785}|WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj|c:\\users\\hmarc\\downloads\\projeto_crud_mvc_sql-main\\webcrudmvcsql\\webcrudmvcsql.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{80925525-FCD1-46A0-A5A0-9BB75F280785}|WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj|solutionrelative:webcrudmvcsql\\webcrudmvcsql.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80925525-FCD1-46A0-A5A0-9BB75F280785}|WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj|c:\\users\\hmarc\\downloads\\projeto_crud_mvc_sql-main\\webcrudmvcsql\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80925525-FCD1-46A0-A5A0-9BB75F280785}|WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj|solutionrelative:webcrudmvcsql\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80925525-FCD1-46A0-A5A0-9BB75F280785}|WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj|c:\\users\\hmarc\\downloads\\projeto_crud_mvc_sql-main\\webcrudmvcsql\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{80925525-FCD1-46A0-A5A0-9BB75F280785}|WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj|solutionrelative:webcrudmvcsql\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80925525-FCD1-46A0-A5A0-9BB75F280785}|WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj|c:\\users\\hmarc\\downloads\\projeto_crud_mvc_sql-main\\webcrudmvcsql\\webcrudmvcsql.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{80925525-FCD1-46A0-A5A0-9BB75F280785}|WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj|solutionrelative:webcrudmvcsql\\webcrudmvcsql.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80925525-FCD1-46A0-A5A0-9BB75F280785}|WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj|c:\\users\\hmarc\\downloads\\projeto_crud_mvc_sql-main\\webcrudmvcsql\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80925525-FCD1-46A0-A5A0-9BB75F280785}|WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj|solutionrelative:webcrudmvcsql\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80925525-FCD1-46A0-A5A0-9BB75F280785}|WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj|c:\\users\\hmarc\\downloads\\projeto_crud_mvc_sql-main\\webcrudmvcsql\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80925525-FCD1-46A0-A5A0-9BB75F280785}|WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj|solutionrelative:webcrudmvcsql\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80925525-FCD1-46A0-A5A0-9BB75F280785}|WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj|c:\\users\\hmarc\\downloads\\projeto_crud_mvc_sql-main\\webcrudmvcsql\\migrations\\20211219050733_inicial-criacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80925525-FCD1-46A0-A5A0-9BB75F280785}|WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj|solutionrelative:webcrudmvcsql\\migrations\\20211219050733_inicial-criacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebCRUDMVCSQL",
+              "DocumentMoniker": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj",
+              "RelativeDocumentMoniker": "WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj",
+              "ToolTip": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj",
+              "RelativeToolTip": "WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-16T14:08:40.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\WebCRUDMVCSQL\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebCRUDMVCSQL\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\WebCRUDMVCSQL\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebCRUDMVCSQL\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T14:07:34.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\WebCRUDMVCSQL\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebCRUDMVCSQL\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\WebCRUDMVCSQL\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebCRUDMVCSQL\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-16T14:07:23.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebCRUDMVCSQL",
+              "DocumentMoniker": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj",
+              "RelativeDocumentMoniker": "WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj",
+              "ToolTip": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj",
+              "RelativeToolTip": "WebCRUDMVCSQL\\WebCRUDMVCSQL.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-16T14:06:45.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\WebCRUDMVCSQL\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebCRUDMVCSQL\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\WebCRUDMVCSQL\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebCRUDMVCSQL\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T14:06:41.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20211219050733_Inicial-criacao.cs",
+              "DocumentMoniker": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\WebCRUDMVCSQL\\Migrations\\20211219050733_Inicial-criacao.cs",
+              "RelativeDocumentMoniker": "WebCRUDMVCSQL\\Migrations\\20211219050733_Inicial-criacao.cs",
+              "ToolTip": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\WebCRUDMVCSQL\\Migrations\\20211219050733_Inicial-criacao.cs",
+              "RelativeToolTip": "WebCRUDMVCSQL\\Migrations\\20211219050733_Inicial-criacao.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T14:06:42.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\WebCRUDMVCSQL\\Program.cs",
+              "RelativeDocumentMoniker": "WebCRUDMVCSQL\\Program.cs",
+              "ToolTip": "C:\\Users\\hmarc\\Downloads\\PROJETO_CRUD_MVC_SQL-main\\WebCRUDMVCSQL\\Program.cs",
+              "RelativeToolTip": "WebCRUDMVCSQL\\Program.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T14:06:42.007Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
